@@ -1,11 +1,21 @@
 # gh-secure
 
-A [GitHub CLI](https://cli.github.com) extension to enable security features on repositories, following best practices from [GitHub Security Lab](https://securitylab.github.com/protect-your-project.html).
+A [GitHub CLI](https://cli.github.com) extension to enable security features on repositories, following best practices from the [GitHub Security Lab](https://securitylab.github.com/). 
+
+## How do I use it? 
+
+Running the tool will enable security features for your repository in 2 minutes or less.
+
+You can use it from your terminal, with an interactive or a "just do it" mode. 
+![gh-secure CLI demo](./assets/cli-demo.gif)
+
+You can also use it from the GitHub Copilot CLI or the GitHub Copilot App, or any other AI assistant who has access to the tool.
+![gh-secure Copilot App demo](./assets/app-demo.gif)
 
 ## Installation
 
 ```bash
-gh extension install <owner>/gh-secure
+gh extension install GitHubSecurityLab/gh-secure
 ```
 
 ### Prerequisites
